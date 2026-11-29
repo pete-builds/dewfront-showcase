@@ -4,6 +4,25 @@ What changed in DewFront, newest first. Each entry is dated by the weekend its w
 
 ---
 
+## 2026-11-29
+
+- A cold day whose afternoon only grazes 50°F for an hour or two now gets the indoor-air card instead of the shoulder-season windows line, and that line reads "Not muggy all week" so it no longer looks like a promise of no rain.
+
+---
+
+## 2026-11-06
+
+- Browsers now remember to use HTTPS for dewfront.com for a day instead of five minutes.
+- The site publishes a content security policy in report-only mode, listing every service it may load from, ahead of enforcing it.
+
+---
+
+## 2026-10-25
+
+- The high-humidity-but-dry-air note stays quiet below 50°F, where high humidity with a low dew point is just what cold air looks like, and it reads more plainly when it does appear.
+
+---
+
 ## 2026-10-05
 
 - Google Analytics records visits again. Since 2026-09-16 it had been sending every page view marked "no consent", which Google keeps out of its reports, so the site's analytics sat empty. It now sets its two cookies, and the privacy notice names them.
