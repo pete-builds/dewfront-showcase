@@ -4,6 +4,16 @@ What changed in DewFront, newest first. Each entry is dated by the weekend its w
 
 ---
 
+## 2026-12-14
+
+- Snow and ice forecasts. A new card on the Now screen gives snow totals for the next 24 hours, 7 days and 10 days, when each snowfall starts and stops, forecast ice, and roughly how much snow is on the ground. It only appears when there is winter weather to report.
+- In the US the amounts are the National Weather Service's own forecast, and the card says where that stops and the model estimate takes over. For Ithaca this week that meant 1.8 inches where the model alone said 1.3.
+- The 7-day and 10-day lists show snow and ice on each day and night half, and an opened day says it in words.
+- The 24-hour strip grows a Snow row when snow is in view.
+- New alerts for snow and freezing rain in the next day. The freeze warning no longer fires every night of a winter that has already frozen; it still warns of the first freeze and of a freeze after a thaw.
+
+---
+
 ## 2026-11-29
 
 - A cold day whose afternoon only grazes 50°F for an hour or two now gets the indoor-air card instead of the shoulder-season windows line, and that line reads "Not muggy all week" so it no longer looks like a promise of no rain.
